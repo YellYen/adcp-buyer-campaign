@@ -1,0 +1,14 @@
+{
+  "name": "adcp-campaign-copilot",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "test": "npm run test --workspace=packages/agent",
+    "build": "npm run build --workspace=packages/agent && npm run build --workspace=apps/web"
+  }
+}
