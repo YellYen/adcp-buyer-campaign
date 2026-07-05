@@ -1,6 +1,6 @@
 # AdCP Campaign Copilot
 
-[https://github.com/user-attachments/assets/replace-me](https://github.com/user-attachments/assets/53754f6d-2529-42b1-85fc-a00ad6905f52)
+https://github.com/user-attachments/assets/53754f6d-2529-42b1-85fc-a00ad6905f52
 
 An AI buyer agent that runs an advertising campaign end-to-end over the
 [Ad Context Protocol (AdCP)](https://docs.adcontextprotocol.org/docs/intro) — an open
