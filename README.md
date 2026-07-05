@@ -27,21 +27,6 @@ account needed), and LLM calls are low-volume enough to stay near $0 on a normal
 project uses, and what a real buyer/seller needs to transact in production — see
 [`docs/OVERVIEW.md`](docs/OVERVIEW.md).
 
-### Adding the demo video's inline player
-
-`docs/demo.mov` is committed to this repo, so once it's pushed you can click it in
-GitHub's file browser and it'll play inline there. To get it playing at the *top* of
-this README too (the way GitHub renders videos dropped into an issue/PR), GitHub only
-generates that special embed URL through its own web UI upload flow — it can't be
-pre-generated from the command line:
-
-1. Push this repo to GitHub first.
-2. Open this file (`README.md`) in the GitHub web editor, or open a new issue.
-3. Drag `docs/demo.mov` from Finder directly into the comment/edit box.
-4. GitHub uploads it and inserts something like
-   `https://github.com/user-attachments/assets/xxxxxxxx-xxxx-...` — copy that line and
-   replace the placeholder at the top of this file with it, then commit.
-
 ## Why this exists
 
 AdCP is a genuinely new, emerging standard (backed by an industry consortium of
